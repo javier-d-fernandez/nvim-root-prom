@@ -1,0 +1,1 @@
+Scans up to a capped number of lines from a YAML bookmark file to locate project root markers and prints Prometheus counter lines.
