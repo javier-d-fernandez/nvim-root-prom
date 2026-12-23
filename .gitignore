@@ -1,0 +1,6 @@
+# javier-d-fernandez/nvim-root-prom
+build/
+.env.*.local
+*.bak
+lazy-lock.json
+.DS_Store
